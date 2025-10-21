@@ -1,0 +1,195 @@
+/* Define color and font variables at the root for easy changes */
+:root {
+    --blue-primary: #0056b3;
+    --blue-active: #0d6efd;
+    --gray-light: #f8f9fa;
+    --gray-text: #6c757d;
+    --heart-color: #dc3545;
+    --font-primary: 'Inter', sans-serif;
+}
+
+/* General Page Styles */
+body {
+    background-color: var(--gray-light);
+    font-family: var(--font-primary);
+}
+
+.book-details-container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-top: 2rem;
+}
+
+.book-cover-img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.book-info-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.book-title {
+    font-weight: 700;
+    color: #333;
+    margin-right: 1rem;
+}
+
+.book-meta {
+    font-size: 1rem;
+    color: var(--gray-text);
+    margin-bottom: 0.5rem;
+}
+
+.book-meta strong {
+    color: #495057;
+}
+
+.book-description {
+    margin-top: 1rem;
+    line-height: 1.6;
+}
+
+.wishlist-btn {
+    font-size: 1.75rem;
+    color: var(--gray-text);
+    background: none;
+    border: none;
+    transition: color 0.2s;
+}
+.wishlist-btn:hover {
+    color: var(--heart-color);
+}
+.wishlist-btn.active {
+    color: var(--heart-color);
+}
+
+
+.replies-wrapper {
+    margin-left: calc(2.2rem + 1rem); /* Aligns with parent comment text */
+}
+
+/* Utility class to hide elements */
+.hidden {
+    display: none;
+}
+
+.rating {
+        display: flex;
+        /* Reverses the visual order of items to make styling easier */
+        flex-direction: row-reverse;
+        justify-content: flex-end; /* Aligns stars to the start */
+    }
+
+    /* Hide the default radio buttons */
+    .rating input {
+        display: none;
+    }
+
+    /* Style the stars (the labels) */
+    .rating label {
+        font-size: 30px;
+        color: #ccc; /* Color of an unselected star */
+        cursor: pointer;
+        transition: color 0.2s;
+    }
+
+    /* Change color on hover */
+    /* Selects the hovered star and all stars that come after it in the HTML (which are visually before it) */
+    .rating label:hover,
+    .rating label:hover ~ label {
+        color: #ffc107; /* Color of a hovered star */
+    }
+
+    /* Keep stars colored when a rating is selected */
+    /* Selects all stars after the checked radio button */
+    .rating input:checked ~ label {
+        color: #ffc107; /* Color of a selected star */
+    }
+
+/* Comment Section Styles */
+.comments-section {
+    margin-top: 2rem;
+}
+
+.comments-section h2 {
+    margin-bottom: 1.5rem;
+}
+
+.comment-thread {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.comment-avatar .bi-person-circle {
+    font-size: 2.2rem;
+    color: var(--gray-text);
+}
+
+.comment-main {
+    flex-grow: 1;
+}
+
+.comment-author {
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.comment-text {
+    font-size: 0.95rem;
+    margin: 0.25rem 0 0.5rem 0;
+}
+
+.comment-actions {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    font-size: 0.85rem;
+}
+
+.comment-actions .action-btn {
+    background: none;
+    border: none;
+    padding: 0;
+    color: var(--gray-text);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+}
+
+.comment-actions .action-btn:hover {
+    color: var(--blue-primary);
+}
+
+.comment-actions .like-btn.liked {
+    color: var(--blue-active);
+    font-weight: bold;
+}
+
+.replies-toggle-btn {
+    background: none;
+    border: none;
+    color: var(--blue-active);
+    font-weight: 500;
+    padding: 0.25rem 0;
+    margin-top: 0.5rem;
+}
+
+.replies-toggle-btn {
+    text-decoration: none;
+}
+
+.replies-toggle-btn:hover {
+    text-decoration: underline; /* Optional: Keep underline on hover */
+}

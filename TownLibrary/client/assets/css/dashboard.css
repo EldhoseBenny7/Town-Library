@@ -1,0 +1,322 @@
+:root {
+    --yellow-primary: #FFD700;
+    --blue-primary: #4169E1;
+    --black-primary: #000000;
+    --white-primary: #FFFFFF;
+    --gray-light: #f8f9fa;
+    --gray-medium: #6c757d;
+}
+
+body {
+    background-color: var(--gray-light);
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+.header-section {
+    background: linear-gradient(135deg, var(--blue-primary), var(--yellow-primary));
+    color: var(--white-primary);
+    padding: 1rem 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.brand-title {
+    font-weight: 700;
+    font-size: 2rem;
+    margin: 0;
+    color: var(--white-primary);
+}
+
+.navbar-custom {
+    background-color: var(--white-primary);
+    border-bottom: 3px solid var(--yellow-primary);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 0.75rem 0;
+}
+
+/* Using a more specific selector (#navbarNav) to override Bootstrap without !important */
+#navbarNav .navbar-nav .nav-link {
+    color: var(--black-primary);
+    font-weight: 500;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    margin: 0 0.25rem;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+#navbarNav .navbar-nav .nav-link:hover {
+    background-color: var(--yellow-primary);
+    color: var(--black-primary);
+    transform: translateY(-2px);
+}
+
+#navbarNav .navbar-nav .nav-link.active {
+    background-color: var(--blue-primary);
+    color: var(--white-primary);
+}
+
+#navbarNav .navbar-nav .nav-link i {
+    font-size: 1.1rem;
+}
+
+.search-container {
+    position: relative;
+    max-width: 400px;
+    width: 100%;
+}
+
+.search-input {
+    border: 2px solid var(--blue-primary);
+    border-radius: 25px;
+    padding: 0.6rem 3rem 0.6rem 1rem;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: var(--yellow-primary);
+    box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.2);
+}
+
+.search-btn {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: var(--blue-primary);
+    color: var(--white-primary);
+    border: none;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+    background: var(--yellow-primary);
+    color: var(--black-primary);
+}
+
+/* Dropdown Styles */
+.dropdown-menu {
+    border: 2px solid var(--blue-primary);
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    padding: 0.5rem 0;
+}
+
+.dropdown-item {
+    color: var(--black-primary);
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+    background-color: var(--yellow-primary);
+    color: var(--black-primary);
+}
+
+.dropdown-item i {
+    font-size: 1.1rem;
+    width: 20px;
+    text-align: center;
+}
+
+.profile-btn {
+    background: linear-gradient(135deg, var(--blue-primary), var(--yellow-primary));
+    color: var(--white-primary);
+    border: none;
+    border-radius: 25px;
+    padding: 0.6rem 1.25rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.profile-btn:hover {
+    background: linear-gradient(135deg, var(--yellow-primary), var(--blue-primary));
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Main Content & Welcome Section */
+.main-content {
+    padding: 2rem 0;
+    min-height: calc(100vh - 200px);
+}
+
+.welcome-section {
+    background: var(--white-primary);
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid var(--blue-primary);
+}
+
+.welcome-title {
+    color: var(--blue-primary);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.quote-text {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: var(--gray-medium);
+    margin-bottom: 0;
+    border: none;
+    padding: 0;
+}
+
+.quote-author {
+    font-size: 1rem;
+    color: var(--blue-primary);
+    font-weight: 600;
+    margin-top: 0.5rem;
+    font-style: normal;
+}
+
+.author-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 10%;
+    object-fit: cover;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Book Card Styles */
+h3.mt-5 {
+    margin-top: 2rem !important; /* Overriding Bootstrap's default mt-5 if needed */
+    margin-bottom: 1rem;
+}
+
+.book-card-link .card {
+    width: 180px;
+    height: 380px; /* Simplified from min/max height */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-radius: 6px;
+}
+
+.book-card-link .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.book-card-link .card-body {
+    padding: 0.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    flex-grow: 1; /* Allow body to fill remaining space */
+}
+
+.book-card-link .card-title {
+    font-size: 0.9rem;
+    height: 2.5em; /* Limits title to ~2 lines */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.2em;
+    white-space: normal;
+}
+
+/* Live Search Results Styles */
+#search-results {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--white-primary);
+    border: 1px solid #ddd;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    max-height: 300px;
+    overflow-y: auto;
+    z-index: 1000;
+    display: none; /* Hidden by default */
+}
+.search-result-item {
+    padding: 0.75rem 1rem;
+    display: block;
+    color: var(--black-primary);
+    text-decoration: none;
+    border-bottom: 1px solid var(--gray-light);
+}
+
+.search-result-item:last-child {
+    border-bottom: none;
+}
+
+.search-result-item:hover {
+    background-color: var(--yellow-primary);
+}
+
+.search-result-item .author {
+    font-size: 0.85rem;
+    color: var(--gray-medium);
+}
+
+/* Responsive Media Queries */
+@media (max-width: 991px) {
+    .brand-title {
+        font-size: 1.5rem;
+    }
+    .search-container {
+        max-width: 300px;
+        margin: 1rem 0;
+    }
+    .navbar-nav {
+        margin-top: 1rem;
+    }
+    #navbarNav .navbar-nav .nav-link {
+        margin: 0.25rem 0;
+    }
+}
+
+@media (max-width: 767px) {
+    .brand-title {
+        font-size: 1.3rem;
+    }
+    .search-container {
+        max-width: 100%;
+    }
+    .welcome-section {
+        padding: 1.5rem;
+    }
+    #navbarNav .navbar-nav .nav-link {
+        padding: 0.6rem 1rem;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 575px) {
+    .header-section {
+        padding: 0.75rem 0;
+    }
+    .brand-title {
+        font-size: 1.2rem;
+    }
+    .main-content {
+        padding: 1rem 0;
+    }
+    .welcome-section {
+        padding: 1rem;
+    }
+} 
+
